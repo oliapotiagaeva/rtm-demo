@@ -1,0 +1,43 @@
+/* ============================================================
+   РТМ-Клиника — единый футер сайта (эталон: лендинги)
+   Подключается последним, поэтому перебивает локальные стили страниц.
+   ============================================================ */
+/* ── ТЁМНЫЙ ФУТЕР (один в один с главной) ── */
+footer.site-footer{background:#1A2828;padding:56px 60px;text-align:left;margin-top:var(--gap)}
+.site-footer .foot-in{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1.9fr 1.15fr;gap:44px}
+.foot-logo{font-family:var(--serif);font-size:18px;color:#fff;letter-spacing:3px;margin-bottom:12px}
+.foot-tag{font-size:12px;color:rgba(255,255,255,.25);line-height:1.7}
+.foot-ct{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#2A9898;font-weight:500;margin-bottom:16px}
+.foot-links{list-style:none;margin:0;padding:0}
+.foot-links li{margin-bottom:8px}
+.foot-links a{font-size:13px;color:rgba(255,255,255,.35);text-decoration:none;transition:color .2s}
+.foot-links a:hover{color:#fff}
+.foot-dirs{columns:2;column-gap:34px}
+/* названия из двух слов переносятся на вторую строку — внутри пункта
+   строки ставим плотнее, между пунктами зазор остаётся прежним */
+.foot-dirs li{break-inside:avoid;line-height:1.35}
+.foot-contact{font-size:13px;color:rgba(255,255,255,.35);line-height:1.9}
+.foot-contact a{color:rgba(255,255,255,.55);text-decoration:none;transition:color .2s}
+/* при наведении ссылка в футере получала #1A2828 из общего правила
+   buttons.css и сливалась с подложкой футера того же цвета */
+.foot-contact a:hover,
+.site-footer a:hover{color:#FFFFFF}
+/* нижняя строка футера: лицензия, предупреждение, ссылка на правила
+   обработки персональных данных. Раньше блок был пустой и скрытый. */
+.site-footer .foot-bottom{display:block;max-width:1160px;margin:36px auto 0;
+  padding-top:22px;border-top:1px solid rgba(255,255,255,.09)}
+.site-footer .foot-legal{font-size:11.5px;line-height:1.75;color:rgba(255,255,255,.3)}
+.site-footer .foot-legal + .foot-legal{margin-top:8px}
+.site-footer .foot-legal a{color:rgba(255,255,255,.5);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.2)}
+.site-footer .foot-legal a:hover{color:#FFFFFF;border-bottom-color:rgba(255,255,255,.6)}
+.foot-legal{font-size:11px;color:rgba(255,255,255,.18);line-height:1.65}
+@media(max-width:1060px){
+  footer.site-footer{padding:40px 24px}
+  .site-footer .foot-in{grid-template-columns:1fr 1fr;gap:28px}
+  .foot-dirs{columns:1}
+}
+@media(max-width:680px){
+  .site-footer .foot-in{grid-template-columns:1fr}
+  .shell{padding:0 24px}
+  .nav{padding:0 24px}
+}
