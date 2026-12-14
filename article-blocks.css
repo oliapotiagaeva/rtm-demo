@@ -1,0 +1,157 @@
+/* Ручной перенос строки в заголовках: ставится там, где иначе на вторую
+   строку свисает одно-два слова. Первая строка делается короче второй.
+   На узких экранах заголовок переносится сам, перенос снимается. */
+br.lb{display:inline}
+@media (max-width:760px){br.lb{display:none}}
+/* ── Общие хвостовые блоки статей: «Смотрите также», CTA, пагинация, FAQ ──
+   Подключается на страницах со своим inline-CSS (heliksor, interview, mwr-mirna,
+   papilloma, peptid, rtm-diff, screening), где нет article.css.
+   Цвета заданы литералами, чтобы не зависеть от локальных переменных страницы. */
+
+/* ── СМОТРИТЕ ТАКЖЕ (эталон — article.css) ── */
+.related{max-width:1160px;margin:0 auto;padding:28px 60px 72px;border-top:1px solid #D0E4E4;}
+.related .ct{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#1A7878;font-weight:600;margin-bottom:20px;}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.related-grid a{background:#fff;border:1px solid #D0E4E4;border-radius:16px;padding:24px 26px;
+  text-decoration:none;display:block;transition:border-color .2s;}
+.related-grid a:hover{border-color:#1A7878;}
+.related-grid .rl-t{font-family:'Cormorant Garamond',serif;font-size:18px;color:#1A2828;line-height:1.3;margin-bottom:7px;}
+.related-grid .rl-t::after{content:'→';margin-left:8px;opacity:.55;transition:margin-left .2s;}
+.related-grid a:hover .rl-t::after{margin-left:12px;}
+.related-grid .rl-d{font-size:12px;color:#4E6060;opacity:.7;line-height:1.6;}
+
+/* ── CTA-ПОЛОСА ── */
+.cta-strip{background:#E8F4F1;padding:64px 60px;text-align:center;margin-top:8px;}
+.cta-strip h3{font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3vw,34px);font-weight:300;color:#1A2828;margin:0 0 12px;line-height:1.2;}
+.cta-strip p{font-size:14px;color:#4E6060;margin:0 auto 30px;max-width:520px;line-height:1.85;}
+.cta-strip .cta-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+.cta-strip .cta-phone{font-family:'Cormorant Garamond',serif;font-size:20px;color:#1A7878;text-decoration:none;
+  border:1px solid rgba(26,120,120,.4);border-radius:12px;padding:13px 26px;display:inline-flex;align-items:center;justify-content:center;}
+.cta-strip .cta-phone:hover{border-color:#1A7878;background:#fff;}
+.cta-strip .cta-form{background:#1A7878;color:#fff;text-decoration:none;font-size:11px;font-weight:500;letter-spacing:2px;
+  text-transform:uppercase;border-radius:12px;padding:15px 28px;display:inline-flex;align-items:center;justify-content:center;}
+.cta-strip .cta-form:hover{background:#1A2828;}
+
+/* пагинация НЕ трогается — эти страницы стилизуют её сами (.art-pagination-inner/.pag-btn) */
+
+/* ── FAQ ── */
+.faq-section{background:#FEFEFE;padding:80px 0;}
+.faq-wrap{max-width:1160px;margin:0 auto;padding:0 60px;}
+.faq-section .s-title{font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3.2vw,44px);font-weight:300;
+  line-height:1.15;color:#1A2828;margin:0 0 48px;}
+.faq details{border-bottom:1px solid #D0E4E4;padding:26px 0;}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:24px;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq .faq-q{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:300;color:#1A2828;line-height:1.3;}
+.faq .faq-arrow{flex-shrink:0;font-size:20px;color:#1A7878;font-weight:300;transition:transform .2s;}
+.faq details[open] .faq-arrow{transform:rotate(45deg);}
+.faq .faq-a{font-size:14px;line-height:1.9;color:#4E6060;margin-top:18px;max-width:760px;}
+
+@media(max-width:900px){
+  .related{padding:24px 24px 56px;}
+  .related-grid{grid-template-columns:1fr;gap:20px;}
+  .cta-strip{padding:44px 24px;}
+  .faq-wrap{padding:0 24px;}
+}
+
+/* «Все статьи» под блоком «Смотрите также» — по центру колонки */
+.aa-center{text-align:center;margin-top:30px}
+.aa-link{display:inline-flex;align-items:center;gap:10px;font-size:11px;letter-spacing:2px;
+  text-transform:uppercase;font-weight:600;color:#1A7878;text-decoration:none;transition:color .2s}
+.aa-link:hover{color:#1A2828}
+.aa-link .aa-ar{font-size:15px;transition:transform .2s}
+.aa-link:hover .aa-ar{transform:translateX(-4px)}
+
+/* ── Выходные данные научной публикации ───────────────────────────────
+   Автор, конференция, место и издание — то, что делает текст публикацией,
+   а не пересказом. Ставится сразу под заголовком доклада.
+   ──────────────────────────────────────────────────────────────────── */
+.pub-meta{
+  display:grid; grid-template-columns:repeat(2, minmax(0,1fr));
+  gap:14px 32px; margin:18px 0 26px; padding:20px 0 0;
+  border-top:1px solid var(--border-mist, #D0E4E4);
+}
+.pub-meta .pm-l{
+  display:block; font-family:'Montserrat',sans-serif; font-size:10px;
+  letter-spacing:.14em; text-transform:uppercase; font-weight:600;
+  color:var(--charcoal, #4E6060); opacity:.6; margin-bottom:4px;
+}
+.pub-meta .pm-v{
+  display:block; font-family:'Montserrat',sans-serif; font-size:13px;
+  line-height:1.6; font-weight:300; color:var(--forest-shadow, #1A2828);
+}
+@media(max-width:620px){.pub-meta{grid-template-columns:1fr; gap:12px}}
+
+/* ── Ссылки в тексте статьи ───────────────────────────────────────────
+   На страницах с собственным CSS (heliksor, interview, mwr-mirna,
+   papilloma, peptid, rtm-diff, screening) общего правила не было,
+   и браузер рисовал ссылки синими по умолчанию. Берём тот же вид,
+   что в article.css: зелёный текст и тонкое подчёркивание.
+   ──────────────────────────────────────────────────────────────────── */
+.art-body p a, .art-body li a, .art-body td a, .art-main p a, .art-main li a, .art-main td a{
+  color:#115A5A; text-decoration:none; border-bottom:1px solid rgba(17,90,90,.32);
+}
+.art-body p a:hover, .art-body li a:hover, .art-body td a:hover,
+.art-main p a:hover, .art-main li a:hover, .art-main td a:hover{
+  color:#1A2828; border-color:#1A2828;
+}
+.related-grid a, .related-grid a:visited{color:inherit; text-decoration:none}
+.aa-link, .aa-link:visited{color:#115A5A; text-decoration:none}
+
+/* ══ ВЕРТИКАЛЬНЫЙ РИТМ СТАТЬИ (страницы со своим CSS) ════════════════
+   Та же шкала, что в article.css, но для контейнера .art-body:
+   перед заголовком 30, после 10, между абзацами 12, вокруг блоков 20.
+   ═══════════════════════════════════════════════════════════════════ */
+.art-body > *{margin-top:0 !important; margin-bottom:0 !important}
+.art-body > * + *{margin-top:12px !important}
+
+.art-body > * + img, .art-body > * + table, .art-body > * + blockquote,
+.art-body > * + .tldr, .art-body > * + .art-table-wrap, .art-body > * + .result-box,
+.art-body > * + .callout, .art-body > * + .alert, .art-body > * + .pub-meta,
+.art-body > * + .toc-mob, .art-body > * + .stat-band{margin-top:20px !important}
+.art-body > img + *, .art-body > table + *, .art-body > blockquote + *,
+.art-body > .tldr + *, .art-body > .art-table-wrap + *, .art-body > .result-box + *,
+.art-body > .callout + *, .art-body > .alert + *, .art-body > .pub-meta + *,
+.art-body > .toc-mob + *, .art-body > .stat-band + *{margin-top:20px !important}
+
+/* заголовки — последними, перебивают правила блоков */
+.art-body > * + h2, .art-body > * + h3{margin-top:30px !important}
+.art-body > h2 + *, .art-body > h3 + *{margin-top:10px !important}
+.art-body > .art-tag + h1{margin-top:12px !important}
+.art-body > h1 + *{margin-top:14px !important}
+
+/* подпись под таблицей принадлежит таблице, а не следующему абзацу */
+.art-body .table-caption{margin-top:10px !important}
+.art-table-wrap{margin:0 !important}
+
+/* ── Абстракт научной публикации ──────────────────────────────────────
+   Тезисы доклада и подпись автора. Ставится сразу после выходных данных.
+   ──────────────────────────────────────────────────────────────────── */
+.abstract-box{
+  background:#F0F9F9; border-left:2px solid #1A7878; border-radius:0 14px 14px 0;
+  padding:24px 28px; max-width:760px;
+}
+.abstract-box .ab-l{
+  font-family:'Montserrat',sans-serif; font-size:10px; letter-spacing:.14em;
+  text-transform:uppercase; font-weight:600; color:#115A5A; opacity:.75; margin-bottom:12px;
+}
+.abstract-box .ab-t{
+  font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:300;
+  font-size:19px; line-height:1.55; color:#1A2828; margin:0 !important;
+}
+.abstract-box .ab-a{
+  font-family:'Montserrat',sans-serif; font-size:12.5px; line-height:1.6;
+  color:#4E6060; margin-top:14px;
+}
+@media(max-width:600px){.abstract-box{padding:20px 22px} .abstract-box .ab-t{font-size:17px}}
+
+/* ───────────────────────────────────────────────────────────────────
+   Дисклеймер под временем чтения. Ставится во все статьи,
+   КРОМЕ научных публикаций и интервью.
+   ─────────────────────────────────────────────────────────────────── */
+.side-note{background:#FFF6EC; border:1px solid #EFDCC2; border-radius:12px; padding:16px 18px;
+  font-size:12.5px; line-height:1.65; color:var(--slate)}
+.side-note p{margin:0}
+@media(max-width:900px){
+  .art-side .side-note{order:4; width:100%; margin:16px 0 4px}
+}

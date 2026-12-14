@@ -1,0 +1,320 @@
+/* ============================================================
+   РТМ-Клиника — единое скругление кнопок на ВСЕХ страницах.
+   Подключается последним, поэтому перебивает локальные стили.
+   ============================================================ */
+.btn, .btn-fill, .btn-outline, .btn-inv, .btn-light, .btn-more,
+.nav-cta, .price-btn, .cta-btn-main, .cta-phone, .cta-form,
+.pag-btn, .f-link, .interview-cta, .platforms a, .art-pagination a, .btn-read,
+button, input[type="submit"], input[type="button"]{
+  border-radius:12px !important;
+}
+/* круглые остаются круглыми */
+.car-solo, .arrow-btn, .svc-arrow, .faq-arrow, .doc-photo, .monogram,
+.patent-seal, .author-photo, .tnode, .lv-dot{
+  border-radius:50% !important;
+}
+.pill, .fc-tag, .art-tag.pill{border-radius:999px !important;}
+/* поля форм */
+input:not([type="submit"]):not([type="button"]), textarea, select{border-radius:12px !important;}
+
+/* у <button> браузер рисует собственную рамку (2px outset) — снимаем на кнопках сайта */
+button.btn, button.btn-fill, button.btn-outline, button.btn-inv, button.btn-submit{
+  border:0;
+}
+
+/* ══ ЕДИНЫЙ ВИД ССЫЛОК В ТЕКСТЕ ══════════════════════════════════════
+   Подключается на всех страницах сайта. Там, где у страницы нет своего
+   правила, браузер рисовал ссылки синими и посещённые — фиолетовыми.
+   Здесь задаётся один вид для ссылок внутри текста: зелёный #115A5A
+   и тонкое подчёркивание. Навигация, кнопки, карточки и футер имеют
+   собственные стили и этим правилом не затрагиваются.
+   ═══════════════════════════════════════════════════════════════════ */
+p a, li a, td a, dd a, summary a, figcaption a,
+.hero-sub a, .lead a, .sect-head p a, .faq-a a{
+  color:#1A7878; text-decoration:none;
+  border-bottom:1px solid rgba(26,120,120,.55);
+}
+p a:hover, li a:hover, td a:hover, dd a:hover, summary a:hover, figcaption a:hover,
+.hero-sub a:hover, .lead a:hover, .sect-head p a:hover, .faq-a a:hover{
+  color:#1A2828; border-bottom-color:#1A2828;
+}
+
+/* служебные зоны: ссылка наследует цвет блока, без подчёркивания */
+/* footer сюда НЕ добавлять: color:inherit перебивает footer.css и
+   ссылки наследуют цвет контейнера — на тёмном фоне сливаются с ним. */
+nav a:link, nav a:visited,
+.related-grid a:link, .related-grid a:visited,
+.card a:link, .card a:visited, .svc-grid a:link, .svc-grid a:visited,
+.dir-card a:link, .dir-card a:visited, .crumbs a:link, .crumbs a:visited{color:inherit}
+/* .hero-actions сюда НЕ добавлять: внутри лежат кнопки .btn со своим белым
+   текстом (landing.css). color:inherit перебивал его — на лендингах выходил
+   тёмный текст на зелёной заливке. */
+/* ВНИМАНИЕ: у .btn, .btn-inv, .btn-outline, .nav-cta, .price-btn
+   border — это ИХ СОБСТВЕННАЯ РАМКА. Добавлять их сюда нельзя:
+   border-bottom:none срезает рамке нижнюю сторону. */
+nav a, footer a,
+.aa-link, .crumbs a, .art-back, .side-toc a, .foot-col a{
+  border-bottom:none;
+}
+/* у карточек border — это рамка блока, её трогать нельзя: снимаем только подчёркивание */
+.related-grid a, .card a, .svc-grid a, .dir-card a{text-decoration:none}
+footer p a, footer li a{border-bottom:none}
+
+/* ══ ССЫЛКИ БЕЗ СОБСТВЕННОГО КЛАССА ═════════════════════════════════
+   Перелинковка расставила ссылки внутри безымянных div и span —
+   правило p a / li a их не покрывало, браузер красил их синим,
+   а посещённые фиолетовым.
+
+   Селектор обёрнут в :where() — у него НУЛЕВОЙ вес. Поэтому правило
+   перебивает только настройки браузера и отступает перед любым стилем
+   сайта: ссылки в шапке, футере и карточках остаются такими, какими их
+   задали footer.css и стили страниц.
+   Так было сломано раньше: правило с обычным весом перебивало
+   footer.css и гасило текст футера.
+   ═══════════════════════════════════════════════════════════════════ */
+a:where(:not([class])){
+  color:#1A7878;
+  text-decoration:underline;
+  text-decoration-thickness:1px;
+  text-decoration-color:rgba(26,120,120,.55);
+  text-underline-offset:3px;
+}
+a:where(:not([class])):hover{color:#1A2828; text-decoration-color:#1A2828}
+
+/* тёмные плашки: тёмно-зелёный по тёмному нечитаем — светлый акцент.
+   Плашкам, у которых фон задан в разметке атрибутом style, ставится
+   класс on-dark прямо в разметке. Ловить их селектором по атрибуту нельзя:
+   внутри тёмной секции попадаются белые карточки, и мятный текст
+   оказывался на белом. Ссылки со своим фоном в разметке — это кнопки,
+   у них свой цвет: :not([style*="background"]) их не трогает. */
+/* .flat-band сюда НЕ добавлять: на «Услугах» этот блок светлый,
+   мятный текст на белом не читается. Здесь только те классы,
+   у которых подложка тёмная всегда. */
+.cta-band a:not([class]):not([style*="background"]),
+.band-slate a:not([class]):not([style*="background"]),
+.dark-band a:not([class]):not([style*="background"]),
+.on-dark a:not([class]):not([style*="background"]){
+  color:#9FD3CE !important;
+  text-decoration-color:rgba(159,211,206,.45);
+  border-bottom-color:rgba(159,211,206,.45);
+}
+.cta-band a:not([class]):not([style*="background"]):hover,
+.band-slate a:not([class]):not([style*="background"]):hover,
+.dark-band a:not([class]):not([style*="background"]):hover,
+.on-dark a:not([class]):not([style*="background"]):hover{
+  color:#FFFFFF !important;
+  text-decoration-color:rgba(255,255,255,.6);
+  border-bottom-color:rgba(255,255,255,.6);
+}
+
+/* внутри тёмной плашки попадаются светлые панели (.meth-panel на лендингах):
+   там мятная ссылка оказывалась на белом, контраст 1.7 — возвращаем обычную */
+.cta-band .meth-panel a:not([class]),
+.band-slate .meth-panel a:not([class]),
+.dark-band .meth-panel a:not([class]),
+.on-dark .meth-panel a:not([class]){
+  color:#1A7878 !important;
+  text-decoration-color:rgba(26,120,120,.55);
+  border-bottom-color:rgba(26,120,120,.55);
+}
+.cta-band .meth-panel a:not([class]):hover,
+.band-slate .meth-panel a:not([class]):hover,
+.dark-band .meth-panel a:not([class]):hover,
+.on-dark .meth-panel a:not([class]):hover{
+  color:#1A2828 !important;
+  text-decoration-color:#1A2828;
+  border-bottom-color:#1A2828;
+}
+
+/* ══ ВТОРАЯ КНОПКА В ХИРО ═══════════════════════════════════════════
+   Единая обводка на всех страницах — как на «О нас»:
+   рамка #7A9898, текст #4E6060. Раньше на каждой странице был свой
+   цвет рамки (светлая #D0E4E4, на «Услугах» тёмно-зелёная #1A7878).
+   Правило касается только кнопок внутри хиро.
+   ═══════════════════════════════════════════════════════════════════ */
+.hero .btn-inv, .hero .btn-outline,
+.hero-btns .btn-inv, .hero-btns .btn-outline,
+.hero-actions .btn-inv, .hero-actions .btn-outline,
+.art-page-hero-in .btn-inv, .art-page-hero-in .btn-outline,
+.page-hero-in .btn-inv, .page-hero-in .btn-outline{
+  border:1px solid #7A9898 !important;
+  color:#4E6060 !important;
+}
+.hero .btn-inv:hover, .hero .btn-outline:hover,
+.hero-btns .btn-inv:hover, .hero-btns .btn-outline:hover,
+.hero-actions .btn-inv:hover, .hero-actions .btn-outline:hover,
+.art-page-hero-in .btn-inv:hover, .art-page-hero-in .btn-outline:hover,
+.page-hero-in .btn-inv:hover, .page-hero-in .btn-outline:hover{
+  border-color:#1A7878 !important;
+  color:#1A7878 !important;
+}
+
+/* ══ АКТИВНЫЙ ПУНКТ МЕНЮ ════════════════════════════════════════════
+   Подсветка страницы, на которой находится посетитель.
+   Правило было прописано только на «О нас» — на остальных страницах
+   класс active стоял, а цвета к нему не было.
+   ═══════════════════════════════════════════════════════════════════ */
+nav a.active, .nav-links a.active{color:#1A7878 !important}
+nav a.nav-cta.active{color:#FFFFFF !important}
+
+
+/* ══ ЕДИНЫЙ БЛОК ЗАПИСИ (.cta-consult) ══════════════════════════════
+   Стоит на шести основных страницах. Вёрстка блока задана в разметке,
+   здесь только то, чего там быть не может: перенос в одну колонку
+   на телефоне и запрет разрыва имени.
+   ═══════════════════════════════════════════════════════════════════ */
+.nowrap{white-space:nowrap}
+@media (max-width:860px){
+  .cta-consult > div{grid-template-columns:1fr !important;gap:32px !important}
+}
+@media (max-width:680px){
+  /* боковое поле держит секция, внутренний контейнер обнуляем —
+     иначе 20px секции складывались с 60px контейнера и давали 80px */
+  .cta-consult{padding-left:20px !important;padding-right:20px !important}
+  .cta-consult > div{padding-left:0 !important;padding-right:0 !important}
+}
+
+
+/* ══ МОБИЛЬНАЯ ВЁРСТКА: НИЧТО НЕ ШИРЕ ЭКРАНА ════════════════════════
+   Колонка грида (`1fr`) не умеет сжиматься уже, чем min-content своего
+   содержимого. Широкая таблица в статье распирала колонку до 841px, и
+   вся страница ехала вбок на 300–900px. minmax(0,1fr) разрешает сжатие,
+   таблица остаётся прокручиваемой внутри своей обёртки.
+   ═══════════════════════════════════════════════════════════════════ */
+@media (max-width:900px){
+  .art-wrap{grid-template-columns:minmax(0,1fr) !important}
+  .art-wrap > *, .art-main > *, .art-body > *, .art-side > *,
+  .shell > *, main > *{min-width:0}
+  .art-table-wrap, .table-wrap, .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  img{max-width:100%;height:auto}
+  table{max-width:100%}
+}
+
+@media (max-width:680px){
+  /* сетки, заданные прямо в разметке атрибутом style: на телефоне в одну
+     колонку. Через минимум 0, иначе широкая картинка или таблица снова
+     распирает колонку */
+  [style*="grid-template-columns"]{grid-template-columns:minmax(0,1fr) !important}
+  /* именованные многоколоночные блоки страниц */
+  .f-block, .result-grid, .cmp-grid, .two-col{grid-template-columns:minmax(0,1fr) !important}
+  /* элементы флекса и грида по умолчанию не сжимаются ниже содержимого */
+  .section-divider > *, .cmp-wrap, .f-block > *, .result-grid > *{min-width:0}
+  main > div, main > section{max-width:100%}
+}
+
+@media (max-width:680px){
+  /* заголовки секций стояли в одну строку (white-space:nowrap) и на телефоне
+     вылезали на 250-300px: разрешаем перенос и перенос самой строки-декора */
+  .sec-title-row{flex-wrap:wrap}
+  .sec-title, .sec-title-row > *{white-space:normal;min-width:0}
+  /* аккордеоны: длинный вопрос не сжимался рядом с иконкой */
+  summary, summary > *{min-width:0}
+  /* связку имени целиком экран уже не вмещает — на телефоне разрешаем перенос */
+  .nowrap{white-space:normal}
+}
+
+@media (max-width:680px){
+  /* страховка на узких экранах (320px): длинные неразрывные строки —
+     почта, адреса, составные термины — переносятся, а не распирают блок */
+  p, li, td, th, dd, dt, summary, h1, h2, h3, h4, figcaption{overflow-wrap:break-word}
+  a[href^="mailto:"], a[href^="tel:"]{overflow-wrap:anywhere}
+  .contacts-grid{grid-template-columns:minmax(0,1fr)}
+  .contacts-grid > *, .contact-block{min-width:0}
+}
+
+@media (max-width:680px){
+  /* блок во всю ширину на «Интервью»: отрицательные поля считались от 50vw,
+     а 50vw включает полосу прокрутки — на узких экранах вылезало до 56px */
+  .interview .on-dark{margin-left:0 !important;margin-right:0 !important;width:auto !important}
+  /* «Часть II — О методе радиотермометрии» стояло в одну строку с разрядкой 3px
+     и занимало 349px при экране 356px */
+  .section-number{white-space:normal}
+}
+
+/* ══ ШИРОКИЕ ТАБЛИЦЫ НА ПЛАНШЕТЕ И НОУТБУКЕ ═════════════════════════
+   Та же причина, что и на телефоне, но выше breakpoint 900px: боковая
+   колонка 260px + 1fr, и таблица шире остатка распирала страницу.
+   minmax(0,…) ведёт себя как 1fr, когда места хватает.
+   ═══════════════════════════════════════════════════════════════════ */
+.art-wrap{grid-template-columns:260px minmax(0,1fr)}
+.art-main, .art-body, .art-side{min-width:0}
+.art-table-wrap{overflow-x:auto}
+/* Таблица без обёртки .art-table-wrap («РТМ или маммография»): у таблицы
+   max-width не работает, если её min-content шире — поэтому делаем её
+   блоком с собственной горизонтальной прокруткой. */
+.art-body > table, .art-main > table{display:block;overflow-x:auto;max-width:100%}
+/* Блок с отрицательными полями -60px был шире родителя на 120px и на
+   планшете вылезал за экран. */
+@media (max-width:900px){
+  .interview [style*="margin:0 -60px"]{margin-left:0 !important;margin-right:0 !important}
+}
+@media (max-width:680px){
+  /* на телефоне внутренние поля 60px съедали половину экрана */
+  .interview [style*="margin:0 -60px"]{padding-left:0 !important;padding-right:0 !important}
+}
+@media (max-width:900px){
+  /* на планшете блок во всю ширину тоже вылезал: его отрицательные поля
+     складывались с полями родителя */
+  .interview .on-dark{margin-left:0 !important;margin-right:0 !important;width:auto !important}
+}
+
+@media (max-width:900px) and (min-width:681px){
+  /* планшет: сетки из разметки — в две колонки (на телефоне ниже в одну).
+     Четыре колонки и жёсткие 400px в 768px не помещались */
+  [style*="grid-template-columns"]{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+  .sec-title-row{flex-wrap:wrap}
+  .sec-title{white-space:normal;min-width:0}
+}
+
+
+/* ══ КОНТРАСТ-СТРАХОВКА (09.11.2026) ══════════════════════════════════
+   Причина правки: на «Услугах» секция «Общая онкология» имела тёмный фон
+   в атрибуте style, но без класса on-dark — ссылка оставалась зелёной
+   (#1A7878) на тёмно-зелёном (#1A2828), контраст 2,9 вместо 4,5.
+   Класс on-dark теперь проставлен всем тёмным плашкам в разметке,
+   а правила ниже ловят тёмный фон и по атрибуту style — чтобы новая
+   тёмная секция не осталась с нечитаемой ссылкой. */
+/* ПРОВЕРЕНО 09.11.2026: ловить тёмный фон селектором по атрибуту style
+   действительно нельзя — на «Патентах» мятная ссылка уехала на белую
+   карточку внутри тёмной секции, контраст 1,66. Поэтому тёмным плашкам
+   класс on-dark ставится в разметке, а не угадывается из CSS. */
+
+/* Общая отмена: внутри тёмной плашки встречаются светлые карточки со своим
+   фоном в разметке. Там мятная ссылка оказывалась бы на белом — возвращаем
+   обычный тёмно-бирюзовый. Работает для любого вложенного фона, а не только
+   для перечисленных классов. */
+.on-dark [style*="background"] a:not([class]):not([style*="background"]),
+.cta-band [style*="background"] a:not([class]):not([style*="background"]),
+.band-slate [style*="background"] a:not([class]):not([style*="background"]),
+.dark-band [style*="background"] a:not([class]):not([style*="background"]),
+[style*="background:#1A2828"] [style*="background"] a:not([class]):not([style*="background"]){
+  color:#1A7878 !important;
+  text-decoration-color:rgba(26,120,120,.55);
+  border-bottom-color:rgba(26,120,120,.55);
+}
+.on-dark [style*="background"] a:not([class]):not([style*="background"]):hover,
+.cta-band [style*="background"] a:not([class]):not([style*="background"]):hover,
+.band-slate [style*="background"] a:not([class]):not([style*="background"]):hover,
+.dark-band [style*="background"] a:not([class]):not([style*="background"]):hover,
+[style*="background:#1A2828"] [style*="background"] a:not([class]):not([style*="background"]):hover{
+  color:#1A2828 !important;
+  text-decoration-color:#1A2828;
+  border-bottom-color:#1A2828;
+}
+
+/* Светло-мятные полосы #CFE8E8: обычный #1A7878 давал контраст 4,09 —
+   чуть ниже нормы 4,5. Берём затемнённый тон из той же палитры. */
+.band-sage a:not([class]):not([style*="background"]),
+[style*="background:#CFE8E8"] a:not([class]):not([style*="background"]),
+[style*="background: #CFE8E8"] a:not([class]):not([style*="background"]){
+  color:#115A5A !important;
+  text-decoration-color:rgba(17,90,90,.55);
+  border-bottom-color:rgba(17,90,90,.55);
+}
+.band-sage a:not([class]):not([style*="background"]):hover,
+[style*="background:#CFE8E8"] a:not([class]):not([style*="background"]):hover,
+[style*="background: #CFE8E8"] a:not([class]):not([style*="background"]):hover{
+  color:#0D3F3F !important;
+  text-decoration-color:#0D3F3F;
+  border-bottom-color:#0D3F3F;
+}

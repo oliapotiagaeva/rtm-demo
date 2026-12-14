@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico?v=7" sizes="any">
+<link rel="icon" href="/favicon-dark.svg?v=7" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg?v=7" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7">
+<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Радиотермометрия и микроРНК в диагностике рака груди | РТМ-Клиника</title>
+<meta name="description" content="Научная публикация основателей РТМ-Клиники в журнале Diagnostics (MDPI, 2022): радиотермометрия и профиль микроРНК в ранней диагностике рака груди.">
+<link rel="canonical" href="https://rtmclinic.ru/article-mwr-mirna.html">
+<link rel="alternate" hreflang="en" href="https://rtmclinic.ru/article-mwr-mirna.html">
+<link rel="alternate" hreflang="x-default" href="https://rtmclinic.ru/">
+<meta name="robots" content="noindex, nofollow">
+<meta name="keywords" content="passive microwave radiometry breast cancer, microRNA breast cancer detection, RTM diagnostics, radiothermometry oncology, early breast cancer screening">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="РТМ-Клиника / RTM-Klinika">
+<meta property="og:title" content="Радиотермометрия и микроРНК в диагностике рака груди | РТМ-Клиника">
+<meta property="og:description" content="Combining RTM and microRNA biomarkers for early breast cancer detection. Scientific research by L.N. & O.A. Fisher.">
+<meta property="og:url" content="https://rtmclinic.ru/article-mwr-mirna.html">
+<meta property="og:image" content="https://rtmclinic.ru/articles-rna.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Главная","item":"https://rtmclinic.ru/"},
+        {"@type":"ListItem","position":2,"name":"Статьи","item":"https://rtmclinic.ru/articles.html"},
+        {"@type":"ListItem","position":3,"name":"MWR and microRNA","item":"https://rtmclinic.ru/article-mwr-mirna.html"}
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "datePublished": "2020-01-01",
+      "dateModified": "2026-04-08",
+      "name": "Passive Microwave Radiometry and microRNA Detection for Breast Cancer Diagnostics",
+      "url": "https://rtmclinic.ru/article-mwr-mirna.html",
+      "inLanguage": "en",
+      "author": [
+        {"@type":"Person","name":"Leonid N. Fisher"},
+        {"@type":"Person","name":"Olga A. Fisher"}
+      ],
+      "publisher": {"@type":"MedicalOrganization","name":"RTM-Klinika","url":"https://rtmclinic.ru"},
+      "about": {"@type":"MedicalCondition","name":"Breast Cancer"},
+      "keywords": "passive microwave radiometry, microRNA, breast cancer, early detection, RTM"
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--white:#FFFFFF;--deep:#1A2828;--mid:#2A4848;--teal:#1A7878;--teal-light:#2A9898;--slate:#4E6060;--muted:#7A9898;--border:#D0E4E4;--bg:#F4F9F9;--max:1160px;
+  --forest:#1A7878;--forest-shadow:#1A2828;--sage:#CFE8E8;--keylime:#F0F9F9;--mint:#E0F2F2;--slate-hush:#7A9898;--cream:#FEFEFE;--charcoal:#4E6060;--border-mist:#D0E4E4;--r-card:14px;--r-btn:14px;--r-pill:999px}
+html{scroll-behavior:smooth}
+body{font-family:'Montserrat',sans-serif;background:var(--cream);color:var(--charcoal);font-weight:300;line-height:1.8;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:300}
+nav{position:sticky;top:0;z-index:100;background:var(--white);border-bottom:1px solid var(--border);padding:0 60px;display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:18px;letter-spacing:3.5px;color:var(--deep);text-decoration:none;font-weight:300}
+.nav-links{display:flex;gap:28px;list-style:none;align-items:center}
+.nav-links a{font-size:10.5px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--teal)}
+.nav-cta{background:var(--teal)!important;color:var(--white)!important;padding:9px 20px;font-weight:500!important;letter-spacing:1.5px!important;border-radius:14px!important}
+.nav-cta:hover{background:var(--mid)!important}
+
+/* Hero */
+.art-hero{position:relative;background:var(--keylime);min-height:calc(100vh - 64px);padding:88px 60px 56px;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.art-hero::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 80% 50%,rgba(207,232,232,0.4) 0%,transparent 70%);pointer-events:none}
+.art-hero-in{max-width:var(--max);margin:0 auto;position:relative;z-index:1;width:100%}
+.art-back{display:inline-flex;align-items:center;gap:8px;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--charcoal);opacity:.7;text-decoration:none;margin-bottom:32px;transition:color .2s}
+.art-back:hover{color:var(--forest);opacity:1}
+.btn{display:inline-block;text-decoration:none;font-family:'Montserrat',sans-serif;font-size:14px;font-weight:400;padding:14px 21px;border-radius:var(--r-btn);transition:background .2s,border-color .2s,color .2s}
+.cta-box{background:var(--forest);margin:40px 0 0;padding:88px 0}
+.cta-box-in{max-width:var(--max);margin:0 auto;padding:0 60px;display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.cta-box .cta-text{flex:1 1 420px}
+.cta-box .cta-actions{display:flex;gap:12px;flex-wrap:wrap;flex-shrink:0}
+.cta-box h3{font-family:"Cormorant Garamond",serif;font-size:clamp(22px,2.4vw,30px);font-weight:400;color:#FEFEFE;margin-bottom:8px}
+.cta-box p{font-size:15px;color:rgba(254,254,254,.85);line-height:1.6;margin-bottom:0;max-width:520px}
+.cta-box .btn-fill{background:#FEFEFE;color:var(--forest)}
+.cta-box .btn-fill:hover{background:var(--keylime);color:var(--forest-shadow)}
+.cta-box .btn-outline{border:1px solid rgba(254,254,254,.5);color:#FEFEFE}
+.cta-box .btn-outline:hover{background:rgba(254,254,254,.12);border-color:#FEFEFE}
+@media(max-width:640px){.cta-box{padding:36px 0}.cta-box-in{padding:0 24px}}
+.art-wrap{max-width:var(--max);margin:0 auto;padding:44px 60px 0;display:grid;grid-template-columns:260px 1fr;gap:56px;align-items:start}
+@media(max-width:900px){.art-wrap{grid-template-columns:1fr;padding:32px 24px 0;gap:0}}
+.art-side{display:flex;flex-direction:column;gap:26px}
+.side-block{padding-bottom:18px;border-bottom:1px solid var(--border-mist)}
+.side-block:last-of-type{border-bottom:none;padding-bottom:0}
+.side-block .hc-d{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--charcoal);opacity:.6;margin-bottom:6px}
+.side-block .hc-t{font-size:14px;color:var(--forest-shadow);font-weight:500;line-height:1.5}
+.side-block .hc-t a{color:var(--forest);text-decoration:none;border-bottom:1px solid rgba(26,120,120,.3)}
+.side-toc{padding-top:4px}
+.side-toc .toc-t{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--forest);font-weight:600;margin-bottom:14px}
+.side-toc ol{margin:0;padding-left:16px}
+.side-toc li{font-size:13px;line-height:1.6;margin-bottom:10px}
+.side-toc a{color:var(--charcoal);text-decoration:none;border-bottom:1px solid transparent}
+.side-toc a:hover{color:var(--forest);border-bottom-color:var(--forest)}
+.img-slot{background:var(--keylime);border:1px dashed var(--mint);border-radius:var(--r-card);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:24px;margin:30px 0;aspect-ratio:21/9}
+.img-slot .is-t{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--forest);font-weight:600}
+.img-slot .is-d{font-size:12px;color:var(--charcoal);opacity:.6;max-width:320px}
+@media(max-width:900px){.art-side{flex-direction:row;flex-wrap:wrap;gap:20px 32px;padding-bottom:28px;margin-bottom:28px;border-bottom:1px solid var(--border-mist)}.side-block{border-bottom:none;padding-bottom:0;flex:1 1 140px}.side-toc{width:100%}}
+.art-back::before{content:'←';font-size:14px}
+.art-tag{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--forest);font-weight:600;margin-bottom:18px}
+.art-title{font-family:'Cormorant Garamond',serif;font-size:clamp(34px,4.8vw,64px);font-weight:300;color:var(--forest);line-height:1.1;letter-spacing:-0.02em;max-width:820px;margin-bottom:20px}
+.art-authors{font-size:12px;color:var(--charcoal);opacity:.65;letter-spacing:0.5px;line-height:1.9}
+.art-authors span{display:block}
+.art-source{margin-top:20px;padding-top:20px;border-top:1px solid rgba(26,120,120,.15);display:flex;gap:32px;flex-wrap:wrap}
+.art-source-item{font-size:11px;color:var(--charcoal);opacity:.6;letter-spacing:0.5px}
+.art-source-item strong{display:block;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--forest);font-weight:600;margin-bottom:3px}
+
+/* Body */
+.art-body{max-width:880px;margin:0 auto;padding:64px 60px 100px}
+.art-body p.lead{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:400;font-style:italic;line-height:1.5;color:var(--forest);margin-bottom:20px;letter-spacing:0.1px;max-width:720px}
+.art-abstract{background:var(--keylime);border-left:2px solid var(--forest);border-radius:0 var(--r-card) var(--r-card) 0;padding:28px 32px;margin-bottom:48px}
+.art-abstract p{font-family:'Cormorant Garamond',serif;font-size:17px;font-style:italic;font-weight:300;line-height:1.65;color:var(--forest)}
+.art-abstract cite{display:block;margin-top:14px;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--charcoal);opacity:.65;font-style:normal}
+
+h2.sec{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:400;color:var(--forest);margin:44px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--border-mist)}
+p{font-size:14px;line-height:1.88;color:var(--charcoal);margin-bottom:16px}
+p+p{margin-top:0}
+.kw{font-size:11px;color:var(--charcoal);opacity:.65;letter-spacing:1px;font-style:italic;margin-bottom:32px}
+.kw strong{color:var(--forest);text-transform:uppercase;letter-spacing:2px;font-style:normal;font-size:10px}
+
+/* Table */
+.art-table-wrap{overflow-x:auto;margin:28px 0}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{background:var(--keylime);color:var(--forest);font-weight:600;font-size:10px;letter-spacing:1px;text-transform:uppercase;padding:10px 12px;text-align:center;border:1px solid var(--border-mist)}
+td{padding:10px 12px;border:1px solid var(--border-mist);color:var(--charcoal);text-align:center;line-height:1.5}
+tr:nth-child(even) td{background:var(--keylime)}
+tr:first-child td{font-weight:500;color:var(--forest)}
+.table-caption{font-size:11px;color:var(--charcoal);opacity:.65;margin-top:10px;margin-bottom:28px;font-style:italic}
+
+/* Scheme / diagram */
+.scheme{border:1px solid var(--border-mist);border-radius:var(--r-card);padding:28px 32px;margin:28px 0}
+.scheme-title{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--forest);font-weight:600;margin-bottom:18px}
+.scheme-step{display:flex;align-items:flex-start;gap:12px;margin-bottom:8px;font-size:13px;color:var(--charcoal)}
+.scheme-arrow{color:var(--forest);font-size:16px;margin:4px 0 2px 18px;line-height:1}
+.scheme-step::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--forest);flex-shrink:0;margin-top:7px}
+.scheme-sub{font-size:12px;color:var(--charcoal);opacity:.65;margin-left:18px;margin-bottom:12px}
+.scheme-sub span{display:block;line-height:1.7}
+.scheme-sub span::before{content:'↑↓ '}
+
+/* Result box */
+.result-box{background:var(--sage);border-radius:var(--r-card);padding:28px 32px;margin:32px 0}
+.result-box p{color:var(--charcoal);font-size:13px}
+.result-num{font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--forest);line-height:1}
+.result-label{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--forest);opacity:.8;margin-top:4px}
+.result-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.result-item{background:var(--keylime);border-radius:var(--r-card);padding:22px 20px;text-align:center}
+
+.ref-list{font-size:11.5px;color:var(--charcoal);opacity:.7;line-height:1.7;counter-reset:ref}
+.ref-list li{margin-bottom:8px;padding-left:4px;list-style:decimal;margin-left:20px}
+
+footer{background:var(--forest);padding:56px 60px}
+.foot-in{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1.1fr 1.1fr;gap:40px}
+.foot-logo{font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--cream);letter-spacing:3px;margin-bottom:12px}
+.foot-tag{font-size:12px;color:rgba(255,255,255,.55);line-height:1.7}
+.foot-ct{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.7);font-weight:500;margin-bottom:16px}
+.foot-links{list-style:none}
+.foot-links li{margin-bottom:8px}
+.foot-links a{font-size:13px;color:rgba(255,255,255,.7);text-decoration:none;transition:color .2s}
+.foot-links a:hover{color:var(--cream)}
+.foot-contact{font-size:13px;color:rgba(255,255,255,.7);line-height:1.9}
+.foot-contact a{color:var(--cream);text-decoration:none}
+.foot-bottom{display:none}
+.foot-legal{font-size:11px;color:rgba(255,255,255,.45);line-height:1.65}
+@media(max-width:900px){footer{padding:36px 24px}.foot-in{grid-template-columns:1fr;gap:28px}}
+@media(max-width:900px){nav{padding:0 20px}.nav-links{display:none}.art-hero{padding:48px 24px 40px}.art-body{padding:40px 24px 72px}.result-grid{grid-template-columns:1fr 1fr}footer{padding:36px 24px 0}.foot-grid{grid-template-columns:1fr;gap:28px}.foot-bottom{display:none}}
+
+    /* Pagination */
+    .art-pagination {
+      border-top: 1px solid var(--border-mist);
+      padding: 48px 0 72px;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .art-pagination-inner {
+      display: flex;
+      align-items: stretch;
+      gap: 0;
+      border: 1px solid var(--border-mist);
+      border-radius: var(--r-card);
+      overflow: hidden;
+    }
+    .pag-btn {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 20px 24px;
+      text-decoration: none;
+      color: var(--charcoal);
+      transition: background 0.2s;
+      border-right: 1px solid var(--border-mist);
+    }
+    .pag-btn:last-child { border-right: none; }
+    .pag-btn:hover { background: var(--keylime); }
+    .pag-btn.pag-center {
+      justify-content: center;
+      flex: 0 0 180px; white-space: nowrap;
+      padding: 20px 28px;
+      color: var(--forest);
+      border-right: 1px solid var(--border-mist);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .pag-btn.pag-center:hover { background: var(--keylime); color: var(--forest); }
+    .pag-btn.pag-next { justify-content: flex-end; }
+    .pag-btn.disabled {
+      pointer-events: none;
+      border-right-color: var(--border-mist) !important;
+    }
+    .pag-btn.disabled .pag-arrow,
+    .pag-btn.disabled .pag-label {
+      opacity: 0.28;
+    }
+    .pag-arrow { font-size: 18px; color: var(--forest); flex-shrink: 0; }
+    .pag-label { font-family: 'Montserrat', sans-serif; font-size: 12px; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase; color: var(--charcoal); }
+    .pag-title { font-family: 'Cormorant Garamond', serif; font-size: 16px; line-height: 1.3; color: var(--charcoal); }
+
+  
+    .art-read-time {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 500;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--charcoal); opacity: .65; margin-top: 16px;
+    }
+    .art-read-time svg { opacity: 0.6; }
+
+  
+/* иллюстрации */
+.art-img{display:block;max-width:100%;width:auto;height:auto;border-radius:16px;margin:30px 0;background:#fff}
+.art-img.inline{max-width:640px;margin-left:auto;margin-right:auto}
+figure .art-img,.art-fig .art-img,.uzi-grid .art-img{margin:0;width:auto;max-width:100%}
+
+/* ── ведущая типографская плашка статьи ── */
+.lead-plate{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+  border-radius:16px;padding:44px 46px;margin:30px 0;min-height:210px;position:relative;overflow:hidden}
+.lead-plate .lp-kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin-bottom:14px}
+.lead-plate .lp-topic{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,3vw,34px);font-weight:300;line-height:1.2;max-width:640px}
+.lead-plate .lp-rule{width:44px;height:2px;margin-top:20px;opacity:.55}
+
+/* таблицы — полные границы */
+table{border-collapse:collapse;width:100%;max-width:760px;margin:22px 0 28px;font-size:14px;border:1px solid #B7D4D4}
+th{border:1px solid #B7D4D4;background:#E0F2F2;color:#1A5A5A;font-weight:600;font-size:11.5px;letter-spacing:.6px;
+  text-transform:uppercase;padding:12px 14px;text-align:left;vertical-align:top}
+td{border:1px solid #B7D4D4;padding:12px 14px;text-align:left;vertical-align:top;color:#4E6060;line-height:1.6;background:transparent}
+tbody tr:nth-child(even) td{background:#F7FBFB}
+
+
+/* ── типографика по эталону article-vydeleniya-iz-soska ── */
+body{font-family:'Montserrat',sans-serif;font-weight:300;line-height:1.8}
+.art-body .art-title,.art-title,.art-body h1,.art-main h1{
+  font-family:'Cormorant Garamond',serif;font-size:clamp(30px,3.6vw,48px);font-weight:300;
+  color:#1A2828;line-height:1.15;letter-spacing:-0.02em;margin:0 0 18px}
+.art-body p.lead,p.lead,.lead,.art-lead-in{
+  font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:300;font-style:italic;
+  line-height:1.55;color:#1A7878;margin:0 0 24px;max-width:720px}
+.art-body h2.sec,h2.sec,.art-body h2,.art-main h2{
+  font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:400;color:#1A2828;
+  line-height:1.25;margin:12px 0 16px;padding-bottom:0;border-bottom:none}
+.art-body h3.sub,h3.sub,.art-body h3,.art-main h3{
+  font-family:'Montserrat',sans-serif;font-size:16px;font-weight:600;color:#1A2828;
+  line-height:1.8;margin:30px 0 10px}
+.art-body p,.art-main p{font-family:'Montserrat',sans-serif;font-size:15px;font-weight:300;
+  line-height:1.85;color:#4E6060;margin:0 0 18px}
+.art-body li,.art-main li{font-family:'Montserrat',sans-serif;font-size:14.5px;font-weight:300;
+  line-height:1.75;color:#1A2828;margin:0 0 8px}
+.art-tag{font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;color:#1A7878;
+  letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px}
+/* таблицы */
+table{border-collapse:collapse;width:100%;max-width:760px;margin:22px 0 28px;font-size:14px;border:1px solid #B7D4D4}
+th{border:1px solid #B7D4D4;background:#E0F2F2;color:#1A5A5A;font-weight:600;font-size:11.5px;
+  letter-spacing:.6px;text-transform:uppercase;padding:12px 14px;text-align:left;vertical-align:top}
+td{border:1px solid #B7D4D4;padding:12px 14px;text-align:left;vertical-align:top;color:#4E6060;
+  line-height:1.6;background:transparent}
+tbody tr:nth-child(even) td{background:#F7FBFB}
+</style>
+  <link rel="stylesheet" href="article-blocks.css?v=130">
+  <link rel="stylesheet" href="footer.css?v=130">
+  <link rel="stylesheet" href="buttons.css?v=130">
+<style>
+.ru-summary ul{padding-left:20px;margin:14px 0 0}
+.ru-summary li{margin-top:10px;line-height:1.95}
+.ru-summary h3{margin-top:28px}
+.ru-summary{padding-bottom:28px;border-bottom:1px solid var(--hairline,#DCE8EA);margin-bottom:34px}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html?b=0808" class="nav-logo">РТМ-Клиника</a>
+  <ul class="nav-links">
+    <li><a href="index.html?b=0808">Главная</a></li>
+    <li><a href="about.html?b=0808">О нас</a></li>
+    <li><a href="services.html?b=0808">Услуги</a></li>
+    <li><a href="articles.html?b=0808" class="active">Статьи</a></li>
+    <li><a href="prices.html?b=0808">Цены</a></li><li><a href="contacts.html?b=0808">Контакты</a></li><li><a href="contacts.html?b=0808#form-section" class="nav-cta">Записаться</a></li>
+  </ul>
+</nav>
+<div class="art-wrap">
+  <aside class="art-side">
+    <a href="articles.html?b=0808" class="art-back" target="_blank" rel="noopener">Все статьи</a>
+    <div class="side-block">
+      <div class="hc-d">Authors</div>
+      <div class="hc-t"><a href="about.html?b=0808" target="_blank" rel="noopener">L. Fisher, O. Fisher et al. (13)</a></div>
+    </div>
+    <div class="side-block">
+      <div class="hc-d">Journal</div>
+      <div class="hc-t">Diagnostics, MDPI, 2022</div>
+    </div>
+    <div class="side-block">
+      <div class="hc-d">Reading time</div>
+      <div class="hc-t">9 minutes</div>
+    </div>
+    <div class="side-toc">
+      <div class="toc-t">Contents</div>
+      <ol>
+        <li><a href="#ru-summary">Краткое содержание (рус.)</a></li>
+        <li><a href="#introduction">1. Introduction</a></li>
+        <li><a href="#methods">2. Materials and Methods</a></li>
+        <li><a href="#mirna-panel">miRNA Oncopanel&nbsp;— 8 Markers</a></li>
+        <li><a href="#results">3. Results</a></li>
+        <li><a href="#discussion">4. Discussion</a></li>
+        <li><a href="#conclusion">5. Conclusion</a></li>
+      </ol>
+    </div>
+  </aside>
+  <main class="art-body" style="max-width:none;margin:0;padding:0 0 80px;">
+    <div class="art-tag">Научная публикация · Диагностика · МикроРНК</div>
+    <h1 class="art-title">Микроволновая радиотермометрия и&nbsp;микроРНК <br class="lb">в&nbsp;диагностике рака молочной железы</h1>
+
+<section class="ru-summary" id="ru-summary">
+<h2 class="sec">О&nbsp;научной публикации Passive Microwave Radiometry <br class="lb">and microRNA Detection for Breast Cancer Diagnostics, <br class="lb">авторы Л.&nbsp;Н.&nbsp;Фишер, О.&nbsp;А.&nbsp;Фишер, опубликованной <br class="lb">в&nbsp;журнале Diagnostics, MDPI, 2022 <br class="lb">(краткое содержание на&nbsp;русском языке)</h2>
+<p>На&nbsp;этой странице представлен полный оригинал международной научной статьи «Пассивная микроволновая радиотермометрия и&nbsp;определение микроРНК в&nbsp;диагностике рака молочной железы» (Passive Microwave Radiometry and microRNA Detection for Breast Cancer Diagnostics). Работа опубликована в&nbsp;рецензируемом научном журнале Diagnostics (издательство MDPI, Швейцария; опубликована 30 декабря 2022 года, том 13, выпуск 1, статья 118). Исследование подготовили основатели РТМ-Клиники, кандидаты медицинских наук Леонид Наумович и&nbsp;Ольга Алексеевна Фишер совместно с&nbsp;международным коллективом из&nbsp;13 учёных и&nbsp;клиницистов (Великобритания, Россия, Киргизия).</p>
+<h3>Цель исследования и&nbsp;предпосылки</h3>
+<p>Современные методы визуализации (маммография, УЗИ, КТ и&nbsp;МРТ) обнаруживают новообразования размером от&nbsp;3 мм. При&nbsp;категории BI-RADS-3 стандартные клинические рекомендации предусматривают повторную маммографию через 3–6 месяцев. За&nbsp;этот период у&nbsp;2–4% пациенток процесс переходит в&nbsp;категорию BI-RADS-4a с&nbsp;риском злокачественной опухоли до&nbsp;10%, что&nbsp;приводит к&nbsp;потере времени при&nbsp;агрессивных формах роста. Авторы изучили возможности совместного применения пассивной микроволновой радиотермометрии (РТМ) и&nbsp;анализа циркулирующих микроРНК для&nbsp;более раннего прогноза.</p>
+<h3>Материалы и&nbsp;методы</h3>
+<p>В&nbsp;течение 12 месяцев специалисты обследовали 230 пациенток в&nbsp;возрасте 35–55 лет (средний возраст 43 ± 2,4 года). Каждая участница прошла маммографию (AMULET, Fujifilm), УЗИ (DC-60Exp, MindRay), радиотермометрию в&nbsp;22 точках обеих молочных желез на&nbsp;комплексе MWR2020 (ранее РТМ-01-РЭС) и&nbsp;молекулярно-генетическую онкопанель из&nbsp;8 маркеров микроРНК (Oncounite, Сколково).</p>
+<p>Для&nbsp;стратификации риска авторы использовали два расчётных коэффициента — Qmax и&nbsp;R (пороговые значения риска: Qmax &gt; 2,0 и&nbsp;R &gt; 2,5), а&nbsp;также алгоритм искусственного интеллекта (нейросеть без&nbsp;фиксированных весов). Модель прошла обучение на&nbsp;данных 4 377 пациенток группы низкого риска и&nbsp;535 пациенток группы высокого риска, показав точность классификации F<sub>1</sub> = 0,933. Молекулярная панель оценивала экспрессию восьми регуляторных микроРНК (hsa-miR-155, hsa-miR-196a-3p, hsa-miR-222-3p, hsa-let-7a-5p, miR-196a-2, hsa-miR-106a-5p, hsa-miR-21-5p, hsa-miR-137), связанных с&nbsp;делением клеток, апоптозом и&nbsp;ангиогенезом.</p>
+<h3>Основные результаты</h3>
+<ul>
+<li><b>Связь с&nbsp;динамикой BI-RADS.</b> За&nbsp;год наблюдения у&nbsp;трёх пациенток зафиксировано увеличение плотности образования и&nbsp;переход в&nbsp;категорию BI-RADS-4a (в&nbsp;двух случаях диагноз in situ подтверждён гистологически). Рост показателей РТМ (Qmax &gt; 2,0, R &gt; 2,5) и&nbsp;отклонения профиля микроРНК прямо коррелировали с&nbsp;переходом к&nbsp;облигатному предраку.</li>
+<li><b>Опережение стандартного скрининга.</b> По&nbsp;данным исследования, радиотермометрия выявляет метаболические признаки опасного процесса на&nbsp;1,5–2 года раньше, чем&nbsp;узел становится виден на&nbsp;маммограмме. В&nbsp;описанном клиническом случае пациентки П. (1957 г.р.) нейросеть и&nbsp;РТМ указали на&nbsp;высокий риск ещё при&nbsp;отсутствии узловых образований на&nbsp;УЗИ, а&nbsp;через 6 месяцев маммография и&nbsp;УЗИ зафиксировали узел диаметром 20 мм и&nbsp;высокие значения Qmax = 2,45 и&nbsp;R = 3,2.</li>
+</ul>
+<h3>Выводы авторов</h3>
+<p>Сочетание классических методов визуализации (маммографии и&nbsp;УЗИ) с&nbsp;пассивной радиотермометрией, онкопанелью микроРНК и&nbsp;нейросетевым анализом позволяет выявлять облигатный предрак молочной железы задолго до&nbsp;формирования видимой опухоли. Такой подход даёт врачу возможность своевременно назначить онкопрофилактическое лечение и&nbsp;добиться регресса опасных изменений в&nbsp;тканях молочной железы.</p>
+</section>
+
+    <p class="lead">Breast cancer prevention is an important health issue for women worldwide. In this study, we compared the conventional breast cancer screening exams of mammography and ultrasound with the novel approaches of passive microwave radiometry (MWR) and microRNA (miRNA) analysis. While mammography screening dynamics could be completed in 3–6 months, MWR provided a prediction in a matter of weeks or even days. Moreover, MWR has the potential of being complemented with miRNA diagnostics to further improve its predictive quality. These novel techniques can be used alone or in conjunction with more established techniques to improve early breast cancer diagnosis.</p>
+    <img src="st-molekula-model.webp" alt="Молекулярная модель — иллюстрация к анализу микроРНК" class="art-img" width="1600" height="685" loading="lazy">
+
+<h2 class="sec" id="introduction">1. Introduction</h2>
+<p>The main goal of breast cancer screening is to detect the cancer at the earliest possible stage. The modern diagnostic methods of mammography (MMG), ultrasound, computer tomography (CT), and magnetic resonance imaging (MRI) can detect tumors as small as 3 mm in diameter.</p>
+<p>The classification of breast cancer pathology is based on the Breast Imaging Reporting and Database System (BI-RADS) score, which is used by clinicians and radiologists to describe mammogram results. It has been shown that the majority of breast cancer-related deaths are associated with aggressive, fast-growing cancers, and these fall into the category transit BI-RADS-3.</p>
+<p>Clinical recommendations state that a follow-up mammogram should be done within 3–6 months of initial diagnosis. Most of the time, BI-RADS-3 cancers change into BI-RADS-2, which is considered a benign process. Unfortunately, after passive observation, 2–4% of these cases then progress to BI-RADS-4a, indicating a risk of cancer of up to 10%. As a result, many BI-RAD-4a breast cancers are only detected after 3–6 months, thereby preventing these patients with aggressive breast cancer from receiving timely treatment.</p>
+
+<h2 class="sec" id="methods">2. Materials and Methods</h2>
+<p>We first examined 230 patients aged 35–55 years (mean age ± standard deviation: 43 ± 2.4 years) by MMG (AMULET; Fujifilm, Tokyo, Japan) to ascertain BI-RADS scores. The scans were taken in standard craniolateral and mediolateral projections. The patients were then examined by ultrasound (DC-60Exp; MindRay, China), Microwave Radiometry which measures internal radiation from human body passively, MWR (MWR2020 [formerly RTM-01-RES]; Medical Microwave Radiometry Ltd., Edinburgh, UK), and an miRNA oncopanel (Oncounite; Skolkovo, Russia). The follow-up period was 12 months.</p>
+<p>Using the MWR2020 device, internal and skin temperature measurements were conducted at 22 points (left and right breast). The results were visualized and stored in CSV data format for further analysis. We used two empirical coefficients to stratify and divide the patients into three groups depending on the assessed risk of developing breast cancer. The average internal and skin temperatures of the breast tissue were calculated. The difference between the maximum and average skin and internal temperatures for each gland, as well as the maximum temperature difference between separate symmetrical points of the left and right mammary glands (k<sub>int</sub>, internal; k<sub>skin</sub>, skin) were determined. The largest value of Q<sub>max</sub> was chosen as the maximum of the deviations of the internal and skin maximum temperatures from their means. The R coefficient was calculated as the maximum of k<sub>int</sub> and k<sub>skin</sub>, with the difference at the symmetrical point added: R = max(k<sub>int</sub>, k<sub>skin</sub>) + (t<sup>n</sup><sub>l</sub> − t<sup>r</sup><sub>n</sub>). For cases where Q<sub>max</sub> &gt; 2.0 and R &gt; 2.5, a malignant tumor was suspected. Conversely, if Q<sub>max</sub> &lt; 2.0 and R &lt; 2.5, a benign tumor was diagnosed. If either Q<sub>max</sub> or R exceeded these thresholds, both malignant and benign tumors were possible.</p>
+<p>Simultaneously with the described method, to determine the risk group according to microwave radiometry, artificial intelligence methods were used, in particular, the weight agnostic neural network, configured by the bi-population covariance matrix adaptation evolution strategy method. The main feature of this neural network is that at the stage of searching for the optimal network architecture for the task, the average weights of the model are used. Thus, a high convergence of the neural network optimal architecture selection is achieved. The neural network was trained on a sample of 4377 low-risk breast cancer patients and 535 high-risk patients.</p>
+<p>Isolation of miRNA was carried out according to the following method: Proteinase K was added to the patient samples to a concentration of 5 μM and incubated at 56°C for 1 h. The samples were applied to Exiqon columns and centrifuged at 2,000 g in an Eppendorf 5104 centrifuge. The washing buffer and buffer were centrifuged again at 2,000 g. This washing procedure was repeated three times. Reverse transcription was performed by adding 8 μL of reverse transcriptase to 8 μL of sample and incubating the mixture for 1 h at 60°C. Real-time polymerase chain reaction (qPCR) was performed using an Applied Biosystems 7500 Real-Time PCR System with primers for the following miRNAs: hsa-miR-199a, hsa-miR-184, miR-24-3p, miRNA-195, hsa-miR-21-5p, and hsa-miR-195. The results were analyzed using GenEx qPCR software (MultiD Analyses AB, Gothenburg, Sweden).</p>
+
+<h2 class="sec" id="mirna-panel">miRNA Oncopanel&nbsp;— 8 Markers</h2>
+<div class="art-table-wrap">
+<table>
+  <thead>
+    <tr><th>N</th><th>Marker</th><th>Role</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>Hsa-miR-155</td><td>Causes decrease in taurine levels; increased in individuals with taurine deficiency; associated with estrogen-positive tumors</td></tr>
+    <tr><td>2</td><td>Hsa-miR-196a-3p</td><td>Oncogenic effects; found in various tumor types</td></tr>
+    <tr><td>3</td><td>Hsa-miR-222-3p</td><td>Oncogenic; leads to increased cell proliferation, inhibition of apoptosis, angiogenesis</td></tr>
+    <tr><td>4</td><td>Hsa-let-7a-5p</td><td>Increases integrin B-3 (tumor necrosis factor control); reduces disease risk</td></tr>
+    <tr><td>5</td><td>Micro-RNA-196a-2</td><td>Protective factor; reduces tumor growth and migration; reduces formation risk</td></tr>
+    <tr><td>6</td><td>Hsa-miR-106a-5p</td><td>Induces apoptosis, reduces proliferation; reduced in tumors</td></tr>
+    <tr><td>7</td><td>Has-miR-21-5p</td><td>Activates PI3K/Akt pathway; increased cell proliferation and survival; increased in at-risk individuals</td></tr>
+    <tr><td>8</td><td>Hsa-miR-137</td><td>Regulates proliferation and apoptosis; reduced in at-risk individuals</td></tr>
+  </tbody>
+</table>
+<p class="table-caption">miRNA markers included in the oncopanel analysis.</p>
+</div>
+
+<h2 class="sec" id="results">3. Results</h2>
+<p>MMG exams were performed two times over the course of a year. Three patients showed an increase in tumor density (&gt;5) and were transferred to the BI-RADS-4a category. We found a positive correlation between an increase in BI-RADS and increases in the Q<sub>max</sub> and R coefficients. Moreover, an increase in BI-RADS correlated significantly with an increase in oncological miRNA. For those patients where there was no increase in radiological density, there were no negative dynamics associated with MWR or the miRNA oncopanel.</p>
+<p>From morphological studies of punctures in patients with an increase in BI-RADS, it was found that high MWR coefficients (Q<sub>max</sub> &gt; 2.0 and R &gt; 2.5) and miRNA changes (&gt;5) indicated a risk of developing obligate precancer, where the tumor never progresses into any type of lesion other than cancer. These results were confirmed by in situ histological parameters in two cases.</p>
+
+<p><strong>Table 1.</strong> miRNA expression at the initial investigation in patient P. Changes in the quantitative indicator (copies/μL) between 'Norm' and 'Pathology' of 1.5–2 times indicate a slight increase (risk factor = 1), 2–5 times indicate a moderate increase (risk factor = 2), and 5 times or above indicate a significant increase (risk factor = 3). The threshold for each miRNA was determined by precedent statistics from literature. Concentration values are presented as log base 2 miRNA (copies/μL).</p>
+<div class="art-table-wrap">
+<table>
+  <thead>
+    <tr><th>N</th><th>Marker</th><th>Norm</th><th>Pathology</th><th>Fold change</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>Hsa-miR-155</td><td>28,294</td><td>202,238</td><td>7.1</td></tr>
+    <tr><td>2</td><td>Hsa-miR-196a-3p</td><td>104,809</td><td>324,654</td><td>3.1</td></tr>
+    <tr><td>3</td><td>Hsa-miR-222-3p</td><td>159,928</td><td>88,908</td><td>0.6</td></tr>
+    <tr><td>4</td><td>Hsa-let-7a-5p</td><td>1,332,568</td><td>2,660,531</td><td>2.0</td></tr>
+    <tr><td>5</td><td>Micro-196a-2</td><td>1,669,957</td><td>3,333,191</td><td>2.0</td></tr>
+    <tr><td>6</td><td>Hsa-miR-106a-5p</td><td>380,633</td><td>76,120</td><td>0.2</td></tr>
+    <tr><td>7</td><td>Has-miR-21-5p</td><td>22,209,402</td><td>111,047,010</td><td>5.0</td></tr>
+    <tr><td>8</td><td>Hsa-miR-137</td><td>555,233,050</td><td>111,047,010</td><td>0.2</td></tr>
+  </tbody>
+</table>
+<p class="table-caption">Table 1. miRNA expression concentrations (copies/μL) in patient P at the initial investigation.</p>
+</div>
+
+<p><em>Clinical Example.</em> Patient P., born in 1957, had complained of scanty discharge from the nipple of the right breast. MMG showed a picture of pronounced adenosis, with a high radiographic density of 5. Ultrasound imaging of the mammary glands, which showed no nodular formations, revealed many microcysts with a diameter of 4–5 mm. MWR examination of the mammary glands showed that Q<sub>max</sub> was elevated (1.7; the threshold is 2) and that R was slightly elevated (1.9; the threshold 2.5). The patient was also classified by the neural network, which identified the patient as being in the high-risk group of developing breast cancer. To further clarify the diagnosis, the patient's levels of miRNAs in the oncopanel were determined (Table 1). The results of the panel indicated that the patient's risk of developing breast cancer was slightly increased and a risk factor of 3 (1 + 1 + 1), which is typical for patients with a low risk of developing breast cancer (Table 2).</p>
+
+<div class="art-table-wrap">
+<table>
+  <thead>
+    <tr><th>N</th><th>Marker</th><th>Expression</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>Hsa-miR-155</td><td>Norm</td></tr>
+    <tr><td>2</td><td>Hsa-miR-196a-3p</td><td>Norm</td></tr>
+    <tr><td>3</td><td>Hsa-miR-222-3p</td><td>Slight increase</td></tr>
+    <tr><td>4</td><td>Hsa-let-7a-5p</td><td>Slight increase</td></tr>
+    <tr><td>5</td><td>Micro-196a-2</td><td>Norm</td></tr>
+    <tr><td>6</td><td>Hsa-miR-106a-5p</td><td>Slight increase</td></tr>
+    <tr><td>7</td><td>Has-miR-21-5p</td><td>Norm</td></tr>
+    <tr><td>8</td><td>Hsa-miR-137</td><td>Norm</td></tr>
+  </tbody>
+</table>
+<p class="table-caption">Table 2. miRNA expression in patient P at the initial investigation.</p>
+</div>
+
+<p>After 6 months, the patient went for a follow-up examination with complaints about the appearance of a nodular formation in the right mammary gland and enlarged axillary lymph nodes on the right. MMG determined a nodular polycyclic formation of 20 mm in diameter in the right mammary gland and the presence of grouped microcalcifications. Ultrasound of the right mammary gland showed an irregularly shaped quadrant hypoechoic formation of 20 mm and enlarged nodes of up to 25 mm in the right axillary region. MWR assessment showed Q<sub>max</sub> and R values of 2.45 and 3.2, respectively, which indicated a probability of developing breast cancer of over 85%.</p>
+
+<div class="result-box">
+  <div class="result-grid">
+    <div class="result-item">
+      <div class="result-num">F1 = 0.933</div>
+      <div class="result-label">Neural network accuracy (cross-validated)</div>
+    </div>
+    <div class="result-item">
+      <div class="result-num">4,377 + 535</div>
+      <div class="result-label">Low-risk + high-risk patients in training set</div>
+    </div>
+    <div class="result-item">
+      <div class="result-num">1.5–2 years</div>
+      <div class="result-label">MWR ahead of mammography in detecting progression</div>
+    </div>
+  </div>
+</div>
+
+<h2 class="sec" id="discussion">4. Discussion</h2>
+<p>We propose a new scientific approach to breast cancer screening that utilizes the biophysical and molecular biology principles of MWR and miRNA analysis. This novel approach could be used to supplement existing established methods, such as MMG and ultrasound. In several clinical examples using two coefficients, data obtained using MWR was shown to be ahead of MMG results by 1.5–2 years. More recently, artificial intelligence-based approaches have been applied to MWR data for early-stage breast cancer prediction. In a study on MWR data from &gt;4000 patients who had been classified by clinicians as either being at low or high risk of developing breast cancer, deep neural networks achieved an accuracy of breast cancer prediction &gt;0.93.</p>
+<p>Despite the advantages afforded by MWR, the technique has certain limitations in some pathologies of the mammary gland. First, with slow growing malignant neoplasms, heat dissipation can be masked by the heat generated by the surrounding tissues. Second, a large malignant neoplasm of the mammary gland (40–50 mm) can be limited to a fibrous capsule, which, like a Dewar's vessel, does not allow heat to go beyond the border of the tumor. These problems can be largely solved with more frequent measurements over the course of a few weeks or even days.</p>
+<p>The thermograms of patients with a high probability of developing cancer display the following features: high spread of skin temperatures (more than 2°C); an area of significantly elevated temperature in the left breast; the same area shows a reduced difference between skin and internal temperatures; high difference between the skin temperatures of symmetrical measurement points of the breasts.</p>
+<p>miRNA-21 is one of the most well-known miRNAs and has been studied extensively in different types of tumors. Its expression has been widely increased in breast cancer, causes apoptosis genes to be blocked and is therefore associated with tumor growth, metastases, and an unfavorable prognosis for the course of the disease. Overexpression of miRNA-155, which manifests as a decrease in the level of taurine and an increase in the level of oxidative stress, is often found in breast tumor tissue and negatively affects survival and chemosensitivity (through the FOXO3a gene) of tumor cells. The activity of miRNA-155 is necessary for the normal functioning of cells; an increase in the expression of this miRNA has been noted in autoimmune diseases and various forms of cancer. In addition, miRNA-155 is associated with the estrogen-positive status of tumors and can potentially serve as a diagnostic marker.</p>
+<p>miRNA-221/222 is classified as an oncogenic miRNA, the overexpression of which in different types of tumors leads to increased cell proliferation, inhibition of apoptosis, and induction of angiogenesis. The suppression and low expression levels of miR-221/222 in breast tumors correlate with the positive status of estrogen receptors and a more favorable prognosis of the disease. According to a previous report, miRNA-205 is a tumorigenesis suppressor; it induces apoptosis and inhibits the growth and invasion of tumor cells.</p>
+<p>Several miRNAs (21, 155, 221, and 222) have been studied in patients diagnosed with breast fibroadenoma. The authors of these studies noted a ten-fold increase in the number of miRNAs that induce apoptosis at the tumor. Breast cancers have complex phenotypes, characterized by a large number of cellular and biomolecular formations. The profiling of breast cancers can be extended by analyzing open proteomic data along with gene expression.</p>
+<p>It is known that miRNAs are aberrantly expressed in the serum, tissues, and peripheral blood mononuclear cells of cancer patients and can serve as biomarkers, making their profiling useful for clinical practice. Four miRNAs—three (miR-24-2-5p, miR3609, and miR-664b-3p) downregulated and one (miR-12-2-5p) overexpressed—were identified as potential biomarkers for patients with locally advanced breast cancer. Nucleic acid sequence-based amplification (NASBA) is a specific single-stranded RNA fragment amplification technique that is useful for highly sensitive miRNA detection. This combined miRNA detection method may be useful for the future development of compact point-of-care testing systems.</p>
+<p>Currently, cancer diagnosis is undergoing a paradigm shift by incorporating molecular biomarkers, such as DNA, RNA, miRNA, and proteins, into the routine diagnostic panel. In recent years, researchers have developed deep learning-based methods for cancer diagnosis. To overcome the superclass problem, an improved generative adversarial network has been proposed, optimized using the Mayfly optimization algorithm. The Enhanced Generative Adversarial Network is a combination of the Deep Convolutional Generative Adversarial Network (DCG) and the Modified Convolutional Neural Network (MCNN). Along with this new algorithm, the algorithms CMiRNA-BC-CNN and CMiRNA-BC-GCNN, which use multi-ohm data with graph convolutional networks, already exist for the classification of cancer miRNA biomarkers.</p>
+
+<h2 class="sec" id="conclusion">5. Conclusion</h2>
+<p>The combined use of the classical methods of MMG and ultrasound exams with MWR, meta-omics, and miRNA with neural networks for early breast cancer screening will make it possible to identify pathologies that will most likely turn into cancer in the future. When used alone, these novel methods indicated slightly raised probabilities of cancer development in patients with high-risk malignancies, while the combination of these methods gave clear indications of these malignancies. This novel approach will make it possible to prescribe at-risk individuals with onco-prophylactic complexes to regress obligate precancers, thereby reducing the number of precancers that develop into breast cancer.</p>
+
+<h2 class="sec">Author Contributions</h2>
+<p style="font-size:12px;color:var(--charcoal)">Methodology, Dmitrii K. Chebanov; Formal analysis, Igor Goryanin; Investigation, Leonid Fisher; Resources, Sergey Vesnin; Data curation, Dmitrii K. Chebanov and Igor Goryanin; Writing&nbsp;— original draft, Olga Fisher and Igor Goryanin; Writing&nbsp;— review &amp; editing, Mike Dixon, Arran Turnbull, Alexey Goltsov, and Indira Kudaibergenova; Project administration, Olga Fisher; Funding acquisition, Leonid Fisher.</p>
+<p style="font-size:12px;color:var(--charcoal)"><strong>Funding:</strong> This research received no external funding.<br>
+<strong>Institutional Review Board Statement:</strong> Protocol N3 14.09.2022 Ethics committee of Russian Academy of Medical-Social Rehabilitation.<br>
+<strong>Informed Consent Statement:</strong> Informed consent was obtained from all subjects involved in the study.<br>
+<strong>Conflicts of Interest:</strong> The authors declare no conflict of interest.</p>
+
+<h2 class="sec">References</h2>
+<ol class="ref-list">
+  <li>Mehraabi M, Zare M. BI-RADS® for mammography and ultrasonography. doi:10.1016/j.mri.2015.02.024; 2015.</li>
+  <li>Lee SJ, Kan YS, Han W, Ryu HS, Chang JM, Cho N, Moon WK. The tumor growth rate of invasive breast cancers during wait times for surgery assessed by ultrasonography. Medicine (Baltimore). 2016 Sep;95(37):e4874.</li>
+  <li>Haaland H, Jenssen EAM, Holland T. The PBCB-study: serum et al. liquid biopsies and patient-reported outcomes for integrative monitoring of patients with early-stage breast cancer: a study protocol for the longitudinal observational Prospective Breast Cancer Biobanking (PBCB) studyBMJ Open 2022;12:e054404. doi:10.1136/bmjopen-2021-054404.</li>
+  <li>Dabi Y, Suisse S, Jormes L, Boutoiller D, Tarrdivel C, Puchar C, A-Darat E, Bendifallah S, Ohas for Improving the Pathophysiology Knowledge for Endometriosis Using Serum Micro-RNA Expression. Diagnostics 2022, 12, 175. https://doi.org/10.3390/diagnostics12010175.</li>
+  <li>Casey M-C, Sweeney KJ, Brown JAL and Kerin MJ (2016). Exploring circulating miRNA in the neoadjuvant treatment of breast cancer. Int. J. Cancer 139, 12–22.</li>
+  <li>Vesnin S, Turnbull AK, Dixon JM, Goryanin I. Modern microwave thermometry for breast cancer. J. Mol. Imaging Dyn. 2017;7:1000136.</li>
+  <li>Goryanin I, Goryanin A, Karbainov S, et al. Passive Microwave Radiometry in Biomedical Studies. Drug Discovery Today 2020;25(4):757–763.</li>
+  <li>Losev AG, Vesnin SG, Sedankin MK, et al. Study of the sensitivity of the RTM-diagnostic device for registration of temperature anomalies in the human body. Biomed. Phys. Eng. Express. 2021;7:025014.</li>
+  <li>Garzon R, Calin GA, Croce CM. MicroRNAs in Human Cancer. Annu Rev Med. 2009;60:167–179.</li>
+  <li>Heneghan HM, Miller N, Lowery AJ, Sweeney KJ, Kerin MJ. MicroRNAs as Novel Biomarkers for Breast Cancer. J Oncol. 2010;2010:950201.</li>
+  <li>Kosaka N, Iguchi H, Ochiya T. Circulating microRNA in body fluid: a new potential biomarker for cancer diagnosis and prognosis. Cancer Sci. 2010;101(10):2087–2092.</li>
+  <li>Mitchell PS, Parkin RK, Kroh EM, et al. Circulating microRNAs as stable blood-based markers for cancer detection. Proc Natl Acad Sci USA. 2008;105(30):10513–10518.</li>
+  <li>Iorio MV, Croce CM. MicroRNA dysregulation in cancer: diagnostics, monitoring and therapeutics. A comprehensive review. EMBO Mol Med. 2012;4(3):143–159.</li>
+  <li>Calin GA, Croce CM. MicroRNA signatures in human cancers. Nat Rev Cancer. 2006;6(11):857–866.</li>
+  <li>Chen X, Ba Y, Ma L, et al. Characterization of microRNAs in serum: a novel class of biomarkers for diagnosis of cancer and other diseases. Cell Res. 2008;18(10):997–1006.</li>
+  <li>Schwarzenbach H, Nishida N, Calin GA, Pantel K. Clinical relevance of circulating cell-free microRNAs in cancer. Nat Rev Clin Oncol. 2014;11(3):145–156.</li>
+  <li>Bray F, Ferlay J, Soerjomataram I, Siegel RL, Torre LA, Jemal A. Global cancer statistics 2018: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J Clin. 2018;68(6):394–424.</li>
+  <li>Yerlan M, Gulnara D, Marek L et al. Role of miRNAs in the development of breast cancer. Cell Biochem Funct. 2021;39(2):143–156.</li>
+  <li>Zhao W, Li Y, Zhang X. Overexpressed MiRNAs in Breast Cancer. Mol Biol Rep. 2019;46(2):2399–2410.</li>
+  <li>Jiang Q, He M, Guan M, et al. MicroRNA-100 inhibits the migration and invasion of breast cancer cells by targeting FZD-8 and inhibiting Wnt/β-catenin signaling pathway. Tumour Biol. 2016;37(4):5001–5011.</li>
+  <li>Chen C, Liu Y, Xu Y, et al. MicroRNA-21 promotes breast cancer cell proliferation, migration, and invasion by directly targeting tumor suppressor PTEN. J Cell Biochem. 2020;121(4):3109–3119.</li>
+  <li>Ferreira LB, Palumbo A, de Mello KD, et al. Overexpression of miR-155 on breast cancer aggressiveness. J Cancer Res Clin Oncol. 2019;145(4):853–859.</li>
+  <li>Hoefer J, Öhlschlager P, Gasslander T, et al. miRNA-205 and miRNA-200c as biomarkers in breast cancer. Eur J Cancer. 2019;122:21–34.</li>
+  <li>Schipper EJ, Gissler M, Sacker A, Bhui K. Breast fibroadenoma and miRNA expression patterns. Int J Cancer. 2018;142(4):721–733.</li>
+  <li>Niu G, Li B, Sun L, An C. MicroRNA-27 in breast cancer: oncomiR or tumor suppressor? J Cell Physiol. 2020;235(5):4085–4094.</li>
+  <li>Yan LX, Huang XF, Shao Q, et al. MicroRNA miR-21 overexpression in human breast cancer is associated with advanced clinical stage, lymph node metastasis and patient poor prognosis. RNA. 2008;14(11):2348–2360.</li>
+  <li>Perou CM, Sørlie T, Eisen MB, et al. Molecular portraits of human breast tumours. Nature. 2000;406(6797):747–752.</li>
+  <li>Sotiriou C, Pusztai L. Gene-expression signatures in breast cancer. N Engl J Med. 2009;360(8):790–800.</li>
+  <li>Zhao L, Luo H, Li X, et al. Exosomal MicroRNAs as Promising Biomarkers for Diagnosis of Breast Cancer. Cancer Biomark. 2017;20(3):253–264.</li>
+  <li>Karssama R, Lin S, Duffy MJ, et al. NASBA-based miRNA detection combined with chemiluminescence for breast cancer biomarker analysis. Biosens Bioelectron. 2018;117:526–533.</li>
+  <li>Swaminathan S, Clements JA, Mahadevan L. Role of microRNA biomarkers in breast cancer and their evaluation as potential response to targeted therapy. Mol Cancer. 2021;20(1):75.</li>
+  <li>Kwon SM, Shin SH, Kim JY, et al. Overcoming the superclass problem in cancer: Improved generative adversarial network using the Mayfly optimization algorithm. Comput Biol Med. 2022;144:105344.</li>
+  <li>Alzubaidi L, Zhang J, Humaidi AJ, et al. Review of deep learning: Concepts, CNN architectures, challenges, and applications. J Big Data. 2021;8(1):53.</li>
+  <li>Bhatt UJ, Ghassemi M, Wachter R, Wiens J. Evaluating and Regulating Clinical Artificial Intelligence. Patterns (N Y). 2021;2(7):100324.</li>
+  <li>Lee G, Kim YW, Jeon JY, Park I, Shin D, Kim Y. Selecting the correct miRNA data via graph convolutional networks for cancer classification. Pattern Recognit. 2022;122:108290.</li>
+</ol>
+  </main>
+</div>
+<section class="related"><div class="ct">Смотрите также</div><div class="related-grid"><a href="diagnostika-rtm.html?b=0808" target="_blank" rel="noopener"><div class="rl-t">РТМ-диагностика</div><div class="rl-d">Ранняя диагностика без облучения</div></a><a href="article-genetika.html?b=0808" target="_blank" rel="noopener"><div class="rl-t">Онкопанель микроРНК</div><div class="rl-d">Молекулярная оценка риска</div></a><a href="article-screening.html?b=0808" target="_blank" rel="noopener"><div class="rl-t">Скрининг предрака</div><div class="rl-d">РТМ и онкопанель микроРНК</div></a></div><div class="aa-center"><a href="articles.html" class="aa-link" target="_blank" rel="noopener"><span class="aa-ar">←</span>Все статьи</a></div></section>
+<div class="cta-strip">
+  <h3>Запишитесь на консультацию маммолога-онколога</h3>
+  <p>Приём ведут основатели клиники&nbsp;— Леонид Наумович и <span class='nowrap'>Ольга Алексеевна Фишер</span>.
+     Подберём программу диагностики и лечения с учётом вашей ситуации. Актуальный прайс-лист&nbsp;— на&nbsp;странице <a href="prices.html?b=0808" target="_blank" rel="noopener">«Цены»</a>.</p>
+  <div class="cta-btns">
+    <a href="tel:+79175193018" class="cta-phone">+7 (917) 519-30-18</a>
+    <a href="contacts.html?b=0808#form-section" class="cta-form" target="_blank" rel="noopener">Записаться онлайн</a>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="foot-in">
+    <div>
+      <div class="foot-logo">РТМ-Клиника</div>
+      <p class="foot-tag">Ранняя диагностика и лечение заболеваний молочной железы.<br>Москва, с 2007 года.</p>
+    </div>
+    <div>
+      <div class="foot-ct">Разделы</div>
+      <ul class="foot-links">
+        <li><a href="index.html?b=0808">Главная</a></li>
+        <li><a href="about.html?b=0808">О нас</a></li>
+        <li><a href="services.html?b=0808">Услуги</a></li>
+        <li><a href="articles.html?b=0808">Статьи</a></li>
+        <li><a href="otzyvy.html?b=0808">Отзывы</a></li>
+        <li><a href="prices.html?b=0808">Цены</a></li>
+        <li><a href="contacts.html?b=0808">Контакты</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="foot-ct">Направления</div>
+      <ul class="foot-links foot-dirs">
+        <li><a href="mammolog-onkolog.html?b=0808">Онколог-маммолог</a></li>
+        <li><a href="mastopatiia.html?b=0808">Лечение мастопатии</a></li>
+        <li><a href="kista.html?b=0808">Киста молочной железы</a></li>
+        <li><a href="fibroadenoma.html?b=0808">Фиброаденома молочной железы</a></li>
+        <li><a href="papilloma.html?b=0808">Внутрипротоковая папиллома</a></li>
+        <li><a href="predrak-mzh.html?b=0808">Предрак молочной железы</a></li>
+        <li><a href="adenoz.html?b=0808">Аденоз молочной железы</a></li>
+        <li><a href="ginekomastiya.html?b=0808">Гинекомастия</a></li>
+        <li><a href="diagnostika-rtm.html?b=0808">РТМ-диагностика</a></li>
+        <li><a href="onkopanel-mikrornk.html?b=0808">Онкопанель микроРНК</a></li>
+        <li><a href="biolazeroterapiya.html?b=0808">Биолазеротерапия</a></li>
+        <li><a href="omeloterapiya.html?b=0808">Омелотерапия</a></li>
+        <li><a href="fotodinamicheskaya-terapiya.html?b=0808">Фотодинамическая терапия</a></li>
+        <li><a href="onkologiya.html?b=0808">Консультация онколога</a></li>
+        <li><a href="onko-reabilitaciya.html?b=0808">Онкологическая реабилитация</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="foot-ct">Контакты</div>
+      <div class="foot-contact">
+        <a href="tel:+79175193018">+7 917 519 30 18</a><br>
+        <a href="mailto:olgafisher2016@yandex.ru">olgafisher2016@yandex.ru</a><br><br>
+        Москва, ул. Большая Почтовая,<br>д. 55/59, стр. 1, 1-й этаж, офис 168
+      </div>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <div class="foot-legal">Лицензия на&nbsp;осуществление медицинской деятельности №&nbsp;ЛО-77-01-009287 от&nbsp;13.11.2014 · В&nbsp;соответствии с&nbsp;Приказом Министерства здравоохранения и&nbsp;социального развития Российской Федерации №&nbsp;744 от&nbsp;1&nbsp;декабря 2005&nbsp;года «Радиотермометрия молочных желез» входит в&nbsp;Стандарт медицинской помощи больным со&nbsp;злокачественным новообразованием молочной железы, код&nbsp;А05.20.002. · Имеются противопоказания, необходима консультация специалиста. · <a href="politika.html?b=0808">Правила обработки персональных данных</a> · ©&nbsp;РТМ-Клиника</div>
+  </div>
+</footer>
+</body>
+</html>
