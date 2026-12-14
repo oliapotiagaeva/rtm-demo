@@ -1,0 +1,37 @@
+/* ============================================================
+   РТМ-Клиника — скруглённый стиль основных страниц
+   Эталон: страница «О нас» (about) — утверждена.
+   Подключается последним, перебивает локальные стили страницы.
+   ============================================================ */
+
+/* ── карточки ── */
+.b-card,.f-card,.rev-card,.t-item,.step,.form-box,.stat-block,.card,.review-card,
+.patent-card,.conf-card,.svc,.svc-card,.price-card,.method-card,.feature,
+.cond-card,.treat-card,.sub-svc,.dir-card,.contact-card,
+/* «Контакты»: карта и блок формы оставались прямыми, в отличие от карточек рядом */
+.map-block,.form-section,.contact-block,.dir-block{border-radius:16px;}
+/* карта внутри блока обрезается по его скруглению */
+.map-block{overflow:hidden;}
+.map-block iframe,.map-block img{display:block;border-radius:16px;}
+div[style*="background:#"]{border-radius:16px;}
+
+/* ── сетки с разделителем 1px → реальный зазор, без «проступающего фона» ── */
+.benefits-grid,.conditions-grid,.sub-svc-grid,.treat-grid,.treat-hero,
+.contacts-grid,.directions,.reviews-grid,.patents-grid,.feature-grid,
+.whom-grid,.trust-grid,.founders-grid{
+  gap:16px !important; background:transparent !important;
+}
+div[style*="gap:1px"]{gap:14px !important;}
+
+/* карточки внутри таких сеток получают тонкую рамку, чтобы читались на белом */
+.benefits-grid > *,.conditions-grid > *,.sub-svc-grid > *,.treat-grid > *,
+.contacts-grid > *,.directions > *{
+  border-radius:16px;
+}
+
+/* ── кнопки и поля формы ── */
+.btn,.btn-fill,.btn-outline,.btn-inv,.nav-cta,button{border-radius:12px;}
+input,textarea,select{border-radius:12px;}
+
+/* ── полноширинные тёмные/цветные ленты остаются прямыми (как на «О нас») ── */
+section,header,footer,.cta-strip,.cta-box,.stat-band{border-radius:0 !important;}
